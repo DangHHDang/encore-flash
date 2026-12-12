@@ -12,8 +12,8 @@ $App   = "$Root\app"
 $Out   = "$Root\build"
 $Keystore = "$Root\keystore\encoreflash.keystore"
 $KsPass = 'encoreflash'
-$VersionCode = 2
-$VersionName = '1.0.1'
+$VersionCode = 3
+$VersionName = '1.0.2'
 
 function Invoke-Tool {
     param([string]$Exe, [string[]]$ToolArgs)

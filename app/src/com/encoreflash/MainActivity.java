@@ -145,7 +145,22 @@ public final class MainActivity extends Activity {
         quietHint.setPadding(0, dp(6), 0, 0);
     }
 
+    /** The Encore family page: it lists every app, so installed copies of this app see apps added later. */
+    static final String FAMILY_URL = "https://danghhdang.github.io/";
+
     private void footer() {
+        LinearLayout more = new LinearLayout(this);
+        more.setPadding(0, dp(14), 0, 0);
+        button(more, "Ứng dụng khác cùng họ Encore", false, v -> {
+            try {
+                startActivity(new android.content.Intent(android.content.Intent.ACTION_VIEW,
+                        android.net.Uri.parse(FAMILY_URL)));
+            } catch (RuntimeException e) {
+                Journal.add(this, "Không mở được trình duyệt: " + e);
+            }
+        });
+        column.addView(more);
+
         String version;
         try {
             version = getPackageManager().getPackageInfo(getPackageName(), 0).versionName;
