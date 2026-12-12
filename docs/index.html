@@ -19,6 +19,12 @@ p { margin: 8px 0; }
 a { color: #ffc21a; }
 ol, ul { padding-left: 22px; margin: 8px 0; }
 li { margin: 7px 0; }
+/* "Cùng họ Encore": a card for each sister app. Floats rather than flexbox, for the BB10 browser. */
+.app { display: block; margin: 10px 0; padding: 12px; background: #171a20; border-radius: 16px; color: #f2f3f5;
+       text-decoration: none; overflow: hidden; }
+.app img { float: left; width: 56px; height: 56px; margin-right: 12px; }
+.app b { font-size: 16px; }
+.app .soft { display: block; margin-top: 2px; }
 </style>
 </head>
 <body>
@@ -27,6 +33,7 @@ li { margin: 7px 0; }
     <img src="icon.png" alt="">
     <h1>Encore Flash</h1>
     <p class="soft">Nháy đèn flash khi có cuộc gọi và tin nhắn, cho BlackBerry 10</p>
+    <p class="soft">Từ tác giả của <a href="https://danghhdang.github.io/encore-music/">Encore Music</a></p>
   </div>
 
   <a class="btn" href="EncoreFlash-1.0.1.apk">Tải về</a>
@@ -63,7 +70,12 @@ li { margin: 7px 0; }
     <li><b>Tin nhắn</b>: chỉ để biết có tin mới. App không đọc nội dung tin.</li>
   </ul>
 
-  <p class="soft">Cùng họ với <a href="https://danghhdang.github.io/encore-music/">Encore Music</a>, trình phát nhạc cho BlackBerry 10.</p>
+  <h2>Cùng họ Encore</h2>
+  <a class="app" href="https://danghhdang.github.io/encore-music/">
+    <img src="encore-music.png" alt="">
+    <b>Encore Music</b>
+    <span class="soft">Trình phát nhạc cho BlackBerry 10, từ cùng tác giả. Bộ chỉnh âm 10 dải, lời bài hát, playlist.</span>
+  </a>
   <p class="soft">Tác giả: DangDHH</p>
 </div>
 </body>
