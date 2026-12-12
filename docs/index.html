@@ -4,46 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Encore Flash cho BlackBerry 10</title>
-<!-- Plain CSS only: this page has to work in the old BlackBerry 10 browser. -->
+<meta name="description" content="Nháy đèn flash khi có cuộc gọi và tin nhắn trên BlackBerry 10, kể cả khi màn hình tắt. Miễn phí.">
+<!-- The look is shared by every app page (app-page.css); this page only sets its accent, electric yellow. -->
+<link rel="stylesheet" href="https://danghhdang.github.io/app-page.css">
 <style>
-body { background: #0e1014; color: #f2f3f5; font-family: sans-serif; margin: 0; padding: 20px 16px; line-height: 1.5; }
-.wrap { max-width: 520px; margin: 0 auto; }
-.top { text-align: center; }
-.top img { width: 96px; height: 96px; }
-h1 { font-size: 26px; margin: 10px 0 2px; }
-h2 { font-size: 17px; margin: 28px 0 8px; }
-p { margin: 8px 0; }
-.soft { color: #98a0ac; font-size: 14px; }
-.btn { display: block; margin: 18px 0 8px; padding: 15px; background: #ffc21a; color: #1a1400; border-radius: 28px;
-       font-weight: bold; font-size: 18px; text-align: center; text-decoration: none; }
-a { color: #ffc21a; }
-ol, ul { padding-left: 22px; margin: 8px 0; }
-li { margin: 7px 0; }
-.home { margin: 0 0 6px; font-size: 14px; }
-.home a { color: #98a0ac; text-decoration: none; }
+.hero { background: #12151b;
+        background: -webkit-radial-gradient(50% 0%, circle, rgba(255, 194, 26, 0.26), rgba(18, 21, 27, 0) 65%), #12151b;
+        background: radial-gradient(circle at 50% 0%, rgba(255, 194, 26, 0.26), rgba(18, 21, 27, 0) 65%), #12151b; }
+.btn { background: #ffc21a; color: #1a1400; }
+a, .steps li:before { color: #ffc21a; }
+.feat li:before { background: #ffc21a; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <p class="home"><a href="https://danghhdang.github.io/">&lsaquo; Họ Encore</a></p>
-  <div class="top">
-    <img src="icon.png" alt="">
-    <h1>Encore Flash</h1>
-    <p class="soft">Nháy đèn flash khi có cuộc gọi và tin nhắn, cho BlackBerry 10</p>
-    <p class="soft">Từ tác giả của <a href="https://danghhdang.github.io/encore-music/">Encore Music</a></p>
+  <div class="bar">
+    <a class="fam" href="https://danghhdang.github.io/"><span class="dots"><i class="d1"></i><i class="d2"></i><i class="d3"></i></span>Họ Encore</a>
+    <a class="src" href="https://github.com/DangHHDang/encore-flash">Mã nguồn</a>
   </div>
 
-  <a class="btn" href="EncoreFlash-1.0.2.apk">Tải về</a>
-  <p class="soft top">Phiên bản 1.0.2 &middot; 69 KB &middot; miễn phí</p>
+  <div class="hero">
+    <img class="appicon" src="icon.png" alt="">
+    <h1>Encore Flash</h1>
+    <p class="lead">Nháy đèn flash khi có cuộc gọi và tin nhắn, cho BlackBerry 10</p>
+    <p class="by">Từ tác giả của <a href="https://danghhdang.github.io/encore-music/">Encore Music</a></p>
+    <div class="pills"><span class="pill">Phiên bản 1.0.2</span><span class="pill">69 KB</span><span class="pill">Miễn phí</span></div>
+    <a class="btn" href="EncoreFlash-1.0.2.apk">Tải về</a>
+    <p class="req">BB10 10.3 trở lên, có đèn flash sau &middot; đã thử trên BlackBerry Classic (Q20)</p>
+  </div>
 
-  <h2>Yêu cầu</h2>
-  <ul>
-    <li>BlackBerry chạy <b>BB10 10.3</b> trở lên, có đèn flash sau.</li>
-    <li>Đã thử trên BlackBerry Classic (Q20). Các máy khác chưa được thử.</li>
+  <h2>TÍNH NĂNG</h2>
+  <ul class="feat">
+    <li><b>Nháy khi có cuộc gọi</b>Nháy liên tục khi máy đổ chuông, kể cả khi màn hình tắt; dừng khi bạn nghe máy.</li>
+    <li><b>Nháy khi có tin nhắn</b>Nháy vài cái khi có tin nhắn mới.</li>
+    <li><b>Chỉnh theo ý bạn</b>Chọn tốc độ nháy, thời gian nháy tối đa và số lần nháy cho tin nhắn.</li>
+    <li><b>Chỉ khi để im lặng</b>Nếu muốn, chỉ nháy khi máy để im lặng hoặc rung.</li>
+    <li><b>Giờ yên lặng</b>Không nháy trong khoảng giờ bạn chọn, ví dụ ban đêm.</li>
   </ul>
 
-  <h2>Cách cài</h2>
-  <ol>
+  <h2>CÁCH CÀI</h2>
+  <ol class="steps">
     <li>Mở trang này bằng trình duyệt trên điện thoại, bấm <b>Tải về</b>.</li>
     <li>Mở file vừa tải trong mục Tải xuống (Downloads) và chọn cài đặt.</li>
     <li>Nếu máy không cho cài, vào Cài đặt &rarr; App Manager &rarr; Installing Apps và cho phép cài ứng dụng từ nguồn khác.</li>
@@ -51,28 +51,20 @@ li { margin: 7px 0; }
     <li>Nếu máy đã có app nháy đèn khác, hãy gỡ app đó. Hai app cùng dùng đèn flash sẽ tranh nhau và nháy chậm.</li>
   </ol>
 
-  <h2>Tính năng</h2>
-  <ul>
-    <li>Nháy liên tục khi có cuộc gọi, kể cả khi màn hình tắt; dừng khi nghe máy</li>
-    <li>Nháy vài cái khi có tin nhắn mới</li>
-    <li>Chọn tốc độ nháy, thời gian nháy tối đa và số lần nháy cho tin nhắn</li>
-    <li>Chỉ nháy khi máy để im lặng hoặc rung, nếu bạn muốn</li>
-    <li>Giờ yên lặng: không nháy trong khoảng giờ bạn chọn, ví dụ ban đêm</li>
-  </ul>
+  <h2>QUYỀN APP XIN</h2>
+  <div class="box">
+    <p><b>Camera</b>: đèn flash được điều khiển qua camera. App không chụp ảnh.</p>
+    <p><b>Điện thoại</b>: để biết khi máy đổ chuông và khi cuộc gọi kết thúc.</p>
+    <p><b>Tin nhắn</b>: chỉ để biết có tin mới. App không đọc nội dung tin.</p>
+  </div>
 
-  <h2>Quyền app xin</h2>
-  <ul>
-    <li><b>Camera</b>: đèn flash được điều khiển qua camera. App không chụp ảnh.</li>
-    <li><b>Điện thoại</b>: để biết khi máy đổ chuông và khi cuộc gọi kết thúc.</li>
-    <li><b>Tin nhắn</b>: chỉ để biết có tin mới. App không đọc nội dung tin.</li>
-  </ul>
-
-  <h2>Cùng họ Encore</h2>
+  <h2>CÙNG HỌ ENCORE</h2>
   <!-- Filled from the shared list at danghhdang.github.io/apps.js; the link stays when scripts are off. -->
   <div id="encore-family" data-current="encore-flash">
     <p><a href="https://danghhdang.github.io/">Xem các app cùng họ Encore</a></p>
   </div>
-  <p class="soft">Tác giả: DangDHH</p>
+
+  <p class="foot">Tác giả: DangDHH &middot; <a href="https://github.com/DangHHDang/encore-flash">Mã nguồn trên GitHub</a></p>
 </div>
 <script src="https://danghhdang.github.io/apps.js"></script>
 </body>
